@@ -1,0 +1,95 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 110px;
+
+  background: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,.04);
+
+  overflow: hidden;
+}
+
+.navbar-logo {
+  text-align: right;
+}
+
+.navbar-logo h2 {
+  color: #4ecdc4;
+   font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.navbar-logo span {
+  color: #777;
+  font-size: .95rem;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+
+  gap: 35px;
+
+  list-style: none;
+
+  flex-wrap: nowrap;
+}
+.navbar-links li {
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+.appointment-btn {
+  background: #4ecdc4;
+  color: white;
+
+  border: none;
+
+  padding: 18px 30px;
+
+  border-radius: 999px;
+
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px 24px;
+    height: auto;
+    gap: 12px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+
+  .navbar-links li {
+    font-size: 0.95rem;
+  }
+
+  .appointment-btn {
+    transform: none;
+    width: auto;
+  }
+}
+
+
+
+
+
